@@ -64,7 +64,7 @@ jobs:
         run: curl -s --fail https://albertbf.com/ > /dev/null
 
       - name: Run Lighthouse audit on production
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           urls: |
             https://albertbf.com/
